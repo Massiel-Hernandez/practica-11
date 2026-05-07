@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Beauty Vibes</title>
+</head>
+<body>
+
+<header class="header">
+  <h1>Beauty Vibes</h1>
+  <nav>
+    <a href="#home">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <video autoplay muted loop class="video-fondo">
+    <source src="https://cdn.coverr.co/videos/coverr-hairdresser-styling-hair-5170/1080p.mp4" type="video/mp4">
+  </video>
+  <div class="hero-text">
+    <h2>Resalta tu belleza natural</h2>
+    <p>En Beauty Vibes ofrecemos servicios profesionales de maquillaje, cuidado de la piel y peinados para que te sientas segura y radiante.</p>
+    <button onclick="saludo()" class="btn-primario">Reservar cita</button>
+  </div>
+</section>
+
+<section id="servicios" class="servicios">
+  <h2>Nuestros Servicios</h2>
+
+  <div class="contenedor">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Maquillaje profesional">
+      <h3>Maquillaje</h3>
+      <p>Maquillaje para eventos, sesiones de fotos y ocasiones especiales.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03" alt="Cuidado de la piel">
+      <h3>Skincare</h3>
+      <p>Tratamientos faciales para mantener una piel sana, limpia y luminosa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e" alt="Peinados">
+      <h3>Peinados</h3>
+      <p>Peinados modernos y elegantes adaptados a tu estilo.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>Contáctanos</h2>
+
+  <form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <textarea placeholder="Escribe tu mensaje"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div class="info">
+    <p>Email: beautyvibes@gmail.com</p>
+    <p>Teléfono: 809-465-8578</p>
+    <p>No pierdas la oportidad de verte Beauty </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Beauty Vibes | Todos los derechos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
